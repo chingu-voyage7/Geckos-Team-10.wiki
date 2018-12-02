@@ -12,7 +12,7 @@ As a user, I want to be able to:
 
 * pay for the items in my shopping cart.
 
-* search for beer recipes by yeast, hops, malt, or food
+* when particular beer is selected give an option to display food
 
 
 
