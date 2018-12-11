@@ -1,6 +1,14 @@
-As a user, I want to be able to:
+## As a user, I want to be able to:
 
-* search for beer products by alcohol content
+### MVP
+
+* see a list of random beers when I first navigate to the page
+
+* search for beer products by name, alcohol content or bitterness level
+
+* click on a beer card and able to see all the details of that specific beer
+
+### App 2.0
 
 * add a beer product to a favorite list or "save for later" list
 
@@ -9,8 +17,5 @@ As a user, I want to be able to:
 * remove items from my shopping cart
 
 * pay for the items in my shopping cart
-
-* when particular beer is selected give an option to display food
-
 
 
