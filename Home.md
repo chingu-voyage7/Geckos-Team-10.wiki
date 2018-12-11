@@ -7,4 +7,5 @@ In addition, users are able log in and "favorite" beers of their choice, see all
 ## Tech Stack
 
 HTML, CSS, React
+
 MaterialUI or React Bootstrap
