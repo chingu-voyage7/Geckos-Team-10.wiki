@@ -6,6 +6,6 @@ In addition, users are able log in and "favorite" beers of their choice, see all
 
 ## Tech Stack
 
-HTML, CSS, React
+HTML, CSS/Sass, React
 
-MaterialUI or React Bootstrap
+MaterialUI or Bootstrap
