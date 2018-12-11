@@ -1,1 +1,1 @@
-![Geckos Team 10 - Beer App User Flow Chart](https://drive.google.com/open?id=1bxAbkHa_fq0Rr-lpsmOxenq25J15gPNi)
+![Geckos Team 10 - Beer App User Flow Chart](https://drive.google.com/file/d/1bxAbkHa_fq0Rr-lpsmOxenq25J15gPNi/view)
