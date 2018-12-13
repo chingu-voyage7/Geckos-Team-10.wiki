@@ -1,4 +1,4 @@
-## Summary of Team Calls
+## Summary of Team Calls and Project Timeline
 
 ### Meeting #8
 Scheduled: Monday, Dec. 17
