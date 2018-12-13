@@ -1,7 +1,10 @@
 ## Summary of Team Calls
 
-### Meeting #7
+### Meeting #8
 Scheduled: Monday, Dec. 17
+
+***
+### Meeting #7
 
 ***
 ### Meeting #6
