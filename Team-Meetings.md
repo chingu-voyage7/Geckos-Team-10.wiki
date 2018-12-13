@@ -1,8 +1,7 @@
 ## Summary of Team Calls
 
 ### Meeting #7
-Scheduled
-Monday, Dec. 17
+Scheduled: Monday, Dec. 17
 
 ***
 ### Meeting #6
