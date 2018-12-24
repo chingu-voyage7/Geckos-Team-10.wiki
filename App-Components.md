@@ -14,5 +14,3 @@ Beer List Item: to display the specifics of each punk beer – picture, name, de
 ## App 2.0
 
 Navbar: to navigate between homepage, favorite, cart, login, logout
-
-...
