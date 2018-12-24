@@ -4,8 +4,11 @@ An e-commerce web app that displays a collection of popular punk beers (name, de
 
 In addition, users are able log in and "favorite" beers of their choice, see all the "saved" items, add products to their shopping cart and check out.
 
+
 ## Tech Stack
 
 HTML, CSS/Sass, React
 
 MaterialUI or Bootstrap
+
+API: [Punk Beer API](https://punkapi.com/)
