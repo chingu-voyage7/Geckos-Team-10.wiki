@@ -1,11 +1,11 @@
 ## Summary of Team Calls and Project Timeline
 
 ### Meeting #12
-**Scheduled: Wed, Jan. 9, 2019 **
+**Scheduled: Wed, Jan. 9, 2019**
 
 
 ### Meeting #11
-**Thurs, Jan 3. 2019**
+**Thurs, Jan. 3**
 
 Holidays!!!
 
@@ -26,7 +26,7 @@ Deliverable:
 + Basic testing
 
 ### Meeting #10
-**Thurs, Dec. 27**
+**Thurs, Dec. 27, 2018**
 
 Holidays!!!
 
@@ -51,7 +51,7 @@ Deliverables:
 
 ***
 ### Meeting #8
-**Mon, December 17**
+**Mon, Dec. 17**
 
 Start work on Filtering functionality
 
@@ -59,7 +59,7 @@ Resubmit pull request of basic display
 
 ***
 ### Meeting #7
-**Thur, December 13**
+**Thurs, Dec. 13**
 
 Git workflow process reviewed
 
@@ -77,7 +77,7 @@ Single filter for now; multiple filters later
 
 ***
 ### Meeting #6
-**Mon, December 10**
+**Mon, Dec. 10**
 
 Reviewed and agreed on user flow chart
 
@@ -92,7 +92,7 @@ Topics to consider: Testing and debugging
 
 ***
 ### Meeting #5
-**Sat, December 8**
+**Sat, Dec. 8**
 
 our MVP is a Single Page App, so let’s stick with Create-React-App for now.
 
@@ -106,7 +106,7 @@ Deliverables
 
 ***
 ### Meeting #4
-**Wed, December 5**
+**Wed, Dec. 5**
 
 Combine user stories on wiki
 
@@ -132,7 +132,7 @@ Deliverables
 
 ***
 ### Meeting #3
-**Sat, December 1**
+**Sat, Dec. 1**
 
 Tighten up team communication
 
@@ -151,7 +151,7 @@ Create User Flow (how user will interact with site) and Developer Flow (what we'
 
 ***
 ### Meeting #2
-**Mon, November 26**
+**Mon, Nov. 26**
 
 Decide between Recipe/Beer app and Productivity app
 
@@ -163,7 +163,7 @@ Use Git boards for project tracking
 
 ***
 ### Meeting #1
-**Fri, November 23**
+**Fri, Nov. 23**
 
 Team introduction and expectation setting
 
