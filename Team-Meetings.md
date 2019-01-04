@@ -1,8 +1,42 @@
 ## Summary of Team Calls and Project Timeline
 
-### Meeting #10
-**Scheduled: Thurs, Dec. 27**
+### Meeting #12
+**Scheduled: Wed, Jan. 9, 2019 **
 
+
+### Meeting #11
+**Thurs, Jan 3. 2019**
+
+Holidays!!!
+
+Reviewed
++ Minimal API call approach
++ Basic search
++ Load more functionality
+
+Deliverable:
++ Merge API-call code into development branch
++ Create separate CSS files for components
++ Refine search bar functionality (to work with stored data)
+  + Load 9 items per search
++ Create filtering dropdown functionality
+  + Alcohol content
+  + Bitterness level
+  + Beer type: Pale Ale, Lager, Stout, Other
++ Basic testing
+
+### Meeting #10
+**Thurs, Dec. 27**
+
+Holidays!!!
+
+App has a limit of 80 results per request.
+There are 234 items.
+Making repeated calls to the API (for search/filter interaction) per visit will be "expensive".
+
+Deliverable:
++ Make three requests to the API to get all data and "store" results for consumption
++ Create test branch to try this approach
 
 ***
 ### Meeting #9
